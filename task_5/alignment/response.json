@@ -1,0 +1,201 @@
+{
+  "info": {
+    "uuid": "f25b7085-f2b6-4ba0-8891-cc97d9d8f3b4",
+    "status": "COMPLETE"
+  },
+  "meta": {
+    "alignment_mode": "pairwise",
+    "alignment_method": "ce"
+  },
+  "results": [
+    {
+      "structures": [
+        {
+          "url": "https://user-upload.rcsb.org/v1/download/4c81a08e-8677-4782-8dc1-0fcc9629018b/task5v13af2_3a5b7_unrelaxed_rank_001_alphafold2_ptm_model_4_seed_000.bcif",
+          "format": "mmcif",
+          "is_binary": true,
+          "name": "task5v13af2_3a5b7_unrelaxed_rank_001_alphafold2_ptm_model_4_seed_000.pdb",
+          "selection": {
+            "asym_id": "A"
+          }
+        },
+        {
+          "url": "https://user-upload.rcsb.org/v1/download/8a95f10f-d41d-4b46-b59b-d6ba9ae7427f/task5v13omega_3a5b7.bcif",
+          "format": "mmcif",
+          "is_binary": true,
+          "name": "task5v13omega_3a5b7.pdb",
+          "selection": {
+            "asym_id": "A"
+          }
+        }
+      ],
+      "structure_alignment": [
+        {
+          "regions": [
+            [
+              {
+                "asym_id": "A",
+                "beg_seq_id": 8,
+                "beg_index": 0,
+                "length": 61
+              },
+              {
+                "asym_id": "A",
+                "beg_seq_id": 72,
+                "beg_index": 67,
+                "length": 29
+              }
+            ],
+            [
+              {
+                "asym_id": "A",
+                "beg_seq_id": 8,
+                "beg_index": 0,
+                "length": 57
+              },
+              {
+                "asym_id": "A",
+                "beg_seq_id": 68,
+                "beg_index": 60,
+                "length": 33
+              }
+            ]
+          ],
+          "transformations": [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0.21899220753703147,
+              -0.7527506610883876,
+              0.6208130598409263,
+              0,
+              -0.9693881798506827,
+              -0.24025485294074184,
+              0.05063755922438967,
+              0,
+              0.1110358942137118,
+              -0.6128980729855646,
+              -0.7823215338508481,
+              0,
+              -2.7130406580284645,
+              -0.8075581772889147,
+              -0.7714512944991785,
+              1
+            ]
+          ],
+          "summary": {
+            "scores": [
+              {
+                "value": 0,
+                "type": "similarity-score"
+              },
+              {
+                "value": 5.07,
+                "type": "RMSD"
+              }
+            ],
+            "n_aln_residue_pairs": 90
+          }
+        }
+      ],
+      "sequence_alignment": [
+        {
+          "sequence": "MAGQHLPVPRLEGVSREQFMQHLYPQRKPLVLEGIDLGPCTSKWTVDYLSQVGGKKEVKIHVAAVAQMDFISKNFVYRTLPFDQLVQRAAEEKHKEFFVS",
+          "regions": [
+            {
+              "asym_id": "A",
+              "beg_seq_id": 8,
+              "beg_index": 0,
+              "length": 57
+            },
+            {
+              "asym_id": "A",
+              "beg_seq_id": 65,
+              "beg_index": 60,
+              "length": 36
+            }
+          ],
+          "gaps": [
+            {
+              "beg_index": 57,
+              "length": 3
+            }
+          ]
+        },
+        {
+          "sequence": "MAGQHLPVPRLEGVSREQFMQHLYPQRKPLVLEGIDLGPCTSKWTVDYLSQVGGKKEVKIHVAAVAQMDFISKNFVYRTLPFDQLVQRAAEEKHKEFFVS",
+          "regions": [
+            {
+              "asym_id": "A",
+              "beg_seq_id": 8,
+              "beg_index": 0,
+              "length": 64
+            },
+            {
+              "asym_id": "A",
+              "beg_seq_id": 72,
+              "beg_index": 67,
+              "length": 29
+            }
+          ],
+          "gaps": [
+            {
+              "beg_index": 64,
+              "length": 3
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "scores": [
+          {
+            "value": 0.96,
+            "type": "sequence-identity"
+          },
+          {
+            "value": 0.98,
+            "type": "sequence-similarity"
+          },
+          {
+            "value": 5.07,
+            "type": "RMSD"
+          },
+          {
+            "value": 0.41,
+            "type": "TM-score"
+          },
+          {
+            "value": 205.38,
+            "type": "similarity-score"
+          }
+        ],
+        "n_aln_residue_pairs": 90,
+        "n_modeled_residues": [
+          100,
+          100
+        ],
+        "seq_aln_len": 96,
+        "aln_coverage": [
+          90,
+          90
+        ]
+      }
+    }
+  ]
+}

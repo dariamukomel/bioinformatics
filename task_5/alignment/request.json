@@ -1,0 +1,40 @@
+{
+  "query": {
+    "options": {
+      "return_sequence_data": false
+    },
+    "context": {
+      "mode": "pairwise",
+      "method": {
+        "name": "ce",
+        "parameters": {
+          "gap_max_size": 30,
+          "gap_opening_penalty": 5,
+          "gap_extension_penalty": 0.5,
+          "fragment_size": 8,
+          "rmsd_threshold": 3,
+          "max_opt_rmsd": 99
+        }
+      },
+      "structures": [
+        {
+          "url": "https://user-upload.rcsb.org/v1/download/33cfbf59-5ca3-4752-8b74-dc9635578dc2/task5v13af2_3a5b7_unrelaxed_rank_001_alphafold2_ptm_model_4_seed_000.bcif",
+          "format": "mmcif",
+          "name": "task5v13af2_3a5b7_unrelaxed_rank_001_alphafold2_ptm_model_4_seed_000.pdb",
+          "selection": {
+            "asym_id": "A"
+          }
+        },
+        {
+          "url": "https://user-upload.rcsb.org/v1/download/32f3c151-9011-4dd6-b85d-38ccf8de11e0/task5v13omega_3a5b7.bcif",
+          "format": "mmcif",
+          "name": "task5v13omega_3a5b7.pdb",
+          "selection": {
+            "asym_id": "A"
+          }
+        }
+      ]
+    }
+  },
+  "files": []
+}
